@@ -1,0 +1,20 @@
+# Node
+node_modules/
+build/
+dist/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+backend/wav2vec2_checkpoints/
+*.bin
+*.pt
+.env
+*.h5
+datasets/
+videos/
+uploads/
+outputs/
